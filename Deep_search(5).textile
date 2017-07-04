@@ -1,0 +1,43 @@
+python Study
+* Number : 1
+* Date : 2017년 7월 4일
+* contents of study
+1. print - 출력
+- python에서 출력하는 명령은 print()이다. 
+- /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 
+- 두 출력을 이어서 출력->t 사용
+- ex)
+print('인생은 유화처럼') -> 인생은 유화처럼
+print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park
+
+print('Hello world!',end=' ') ->붙여나오게 하고 싶을때
+print('Welcome') -> Hello world! Welcome
+
+print('Hello world!',end='t') -> end를 사용해서 연결이 가능하게 한다.
+print('Welcome') -> Hello world!tWelcome
+
+print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
+print('Welcome') -> Hello world!    Welcome
+
+2. type 
+3. 변수
+4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
+5. 반복문
+6. 조건문
+
+
+***
+* Number : 2
+* Date : 2017년 7월 5일
+* contents of study
+7. 모듈
+8. 함수
+9. List
+10. Tuple
+11. Dictionary
+
+***
+* Number : 3
+* Date : 2017년 7월 6일
+* contents of study
+12. 
