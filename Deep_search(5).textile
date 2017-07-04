@@ -1,7 +1,7 @@
 python Study
 * Number : 1
 * Date : 2017년 7월 4일
-* contents of study
+* Contents of study
 1. print - 출력
 - python에서 출력하는 명령은 print(  )이다. 
 - /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 
@@ -23,7 +23,7 @@ print('Welcome') -> Hello world!    Welcome</code></pre>
 ***
 * Number : 2
 * Date : 2017년 7월 5일
-* contents of study
+* Contents of study
 2. type 
 3. 변수
 4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
@@ -38,5 +38,5 @@ print('Welcome') -> Hello world!    Welcome</code></pre>
 ***
 * Number : 3
 * Date : 2017년 7월 6일
-* contents of study
+* Contents of study
 12. 
