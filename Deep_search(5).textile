@@ -3,9 +3,9 @@ python Study
 * Date : 2017년 7월 4일
 * contents of study
 1. print - 출력
-- python에서 출력하는 명령은 print()이다. 
+- python에서 출력하는 명령은 print(  )이다. 
 - /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 
-- 두 출력을 이어서 출력->t 사용
+- 두 출력을 이어서 출력-> t 사용
 - ex)
 
 <pre><code>print('인생은 유화처럼') -> 인생은 유화처럼
