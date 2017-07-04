@@ -10,14 +10,10 @@ python Study
 
 <pre><code>print('인생은 유화처럼') -> 인생은 유화처럼
 print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park</code></pre>
-
-
 <pre><code>print('Hello world!',end=' ') ->붙여나오게 하고 싶을때
-print('Welcome') -> Hello world! Welcome
-</code></pre>
+print('Welcome') -> Hello world! Welcome</code></pre>
 <pre><code>print('Hello world!',end='t') -> end를 사용해서 연결이 가능하게 한다.
 print('Welcome') -> Hello world!tWelcome</code></pre>
-
 <pre><code>print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
 print('Welcome') -> Hello world!    Welcome</code></pre>
 
