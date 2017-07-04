@@ -21,17 +21,18 @@ print('Welcome') -> Hello world!tWelcome</code></pre>
 <pre><code>print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
 print('Welcome') -> Hello world!    Welcome</code></pre>
 
-2. type 
-3. 변수
-4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
-5. 반복문
-6. 조건문
+
 
 
 ***
 * Number : 2
 * Date : 2017년 7월 5일
 * contents of study
+2. type 
+3. 변수
+4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
+5. 반복문
+6. 조건문
 7. 모듈
 8. 함수
 9. List
