@@ -1,5 +1,6 @@
 #### python Study
-* 일시 : 2017년 7월 4일
-* 장소 : 부산대학교 생활원 진리관 나동 715호
-* 공부 내용
+* Number : 1
+* Date : 2017년 7월 4일
+* contents of study
+
 
