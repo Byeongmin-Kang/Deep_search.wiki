@@ -7,19 +7,19 @@ python Study
 - /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 
 - 두 출력을 이어서 출력->t 사용
 - ex)
-<pre><code></code></pre>
-print('인생은 유화처럼') -> 인생은 유화처럼
-print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park
 
-print('Hello world!',end=' ') ->붙여나오게 하고 싶을때
+<pre><code>print('인생은 유화처럼') -> 인생은 유화처럼
+print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park</code></pre>
+
+
+<pre><code>print('Hello world!',end=' ') ->붙여나오게 하고 싶을때
 print('Welcome') -> Hello world! Welcome
+</code></pre>
+<pre><code>print('Hello world!',end='t') -> end를 사용해서 연결이 가능하게 한다.
+print('Welcome') -> Hello world!tWelcome</code></pre>
 
-print('Hello world!',end='t') -> end를 사용해서 연결이 가능하게 한다.
-print('Welcome') -> Hello world!tWelcome
-
-print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
-print('Welcome') -> Hello world!    Welcome
-<pre><code></code></pre>
+<pre><code>print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
+print('Welcome') -> Hello world!    Welcome</code></pre>
 
 2. type 
 3. 변수
