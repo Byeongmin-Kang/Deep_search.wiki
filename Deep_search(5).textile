@@ -7,6 +7,7 @@ python Study
 - /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 
 - 두 출력을 이어서 출력->t 사용
 - ex)
+<pre><code></code></pre>
 print('인생은 유화처럼') -> 인생은 유화처럼
 print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park
 
@@ -18,6 +19,7 @@ print('Welcome') -> Hello world!tWelcome
 
 print('Hello world!',end='\t') ->\를 붙이면 중간에 공간이 생김
 print('Welcome') -> Hello world!    Welcome
+<pre><code></code></pre>
 
 2. type 
 3. 변수
