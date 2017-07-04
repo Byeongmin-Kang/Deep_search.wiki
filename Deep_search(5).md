@@ -3,7 +3,11 @@
 * Date : 2017년 7월 4일
 * contents of study
 1. print - 출력
-1. type
+> python에서 출력하는 명령은 print()이다. /t를 사용하면 tap으로 인식하여 중간에 공간이생긴다. 두 출력을 이어서 출력->t 사용
+> > print('인생은 유화처럼') -> 인생은 유화처럼
+> >>  print('인생은 유화처럼 \t by.prof Park') -> 인생은 유화처럼    by.prof Park
+
+1. type 
 1. 변수
 1. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
 1. 반복문
