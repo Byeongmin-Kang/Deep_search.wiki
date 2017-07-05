@@ -2,5 +2,5 @@
 * 기간 : 2017년 7월 5일 시작
 * 장소 : Home
 * 공부 및 연구 내용 : 
-- 공부중
-- https://github.com/Byeongmin-Kang/Deep_search/tree/master/Datascience에 업데이트
+  *  공부중
+  * https://github.com/Byeongmin-Kang/Deep_search/tree/master/Datascience 업데이트
