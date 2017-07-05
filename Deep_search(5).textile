@@ -51,6 +51,12 @@ print('sum = ',sum)</code></pre>
 <pre><code>total = 1+2+3+4+5
 print(total)</code></pre>
 
+
+***
+
+* Number : 3
+* Date : 2017년 7월 6일
+* Contents of study
 4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
 5. 반복문
 6. 조건문
@@ -59,9 +65,4 @@ print(total)</code></pre>
 9. List
 10. Tuple
 11. Dictionary
-
-***
-* Number : 3
-* Date : 2017년 7월 6일
-* Contents of study
 12. 
