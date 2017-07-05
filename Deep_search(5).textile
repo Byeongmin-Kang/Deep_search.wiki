@@ -66,3 +66,33 @@ print(total)</code></pre>
 10. Tuple
 11. Dictionary
 12. 
+
+***
+* Number : 4
+* Date : 2017년 7월 _일
+* Contents of study
+
+***
+* Number : 5
+* Date : 2017년 7월 _일
+* Contents of study
+
+***
+* Number : 6
+* Date : 2017년 7월 _일
+* Contents of study
+
+***
+* Number : 7
+* Date : 2017년 7월 _일
+* Contents of study
+
+***
+* Number : 8
+* Date : 2017년 7월 _일
+* Contents of study
+
+***
+* Number : 9
+* Date : 2017년 7월 _일
+* Contents of study
