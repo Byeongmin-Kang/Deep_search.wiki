@@ -25,6 +25,16 @@ print('Welcome') -> Hello world!    Welcome</code></pre>
 * Date : 2017년 7월 5일
 * Contents of study
 2. type 
+- python도 다른 프로그래밍언어와 같이 데이터에 type이 존재한다.
+- int : 정수형 데이터
+- float (f) : 실수형 데이터
+- boolean : 논리형 (True,False)
+- str : 문자 데이터
+- ex)
+
+<pre><code>d = int(8)</code></pre> 
+<pre><code>f = float(20.5)</code></pre>
+<pre><code>s = str('Have a good day~!')</code></pre>
 3. 변수
 4. 연산(+,-,/,*,**,//,%,==,!=,!>,>,>=,<,<=,True, False)
 5. 반복문
