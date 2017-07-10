@@ -65,31 +65,31 @@ print(total)</code></pre>
 - == 같다는 의미 입니다. 
 - ex)
 
-<pre><code>num1=1 
-num2=2
+<pre><code>num1 = 1 
+num2 = 2
 result = num1 + num2</code></pre>
-<pre><code>num1=5
-num2=3
-result = num1-num2</code></pre>
-<pre><code>num1=8
-num2=6
-result=num1/num2 #->1 기본이 int형이다 주의!</code></pre>
-<pre><code>num1=2
-num2=3
-result = num1*num2</code></pre>
-<pre><code>num1=2
-num2=3
-result=num1**num2 #**은 제곱계산을 나타낸다. -> 2*2*2 = 8</code></pre>
-<pre><code>num1=11
-num2=2
-result1=num1//num2 # 몫 5
-result2=num1%num2 # 나머지 1 </code></pre>
 <pre><code>num1 = 5
-num2=3
-num1==num2 #False
-num1!=num2 #True
-num1>=num2 #True
-num1<=num2 #False</code></pre>
+num2 = 3
+result = num1-num2</code></pre>
+<pre><code>num1 = 8
+num2 = 6
+result=num1/num2 #->1 기본이 int형이다 주의!</code></pre>
+<pre><code>num1 = 2
+num2 = 3
+result = num1*num2</code></pre>
+<pre><code>num1 = 2
+num2 = 3
+result = num1**num2 #**은 제곱계산을 나타낸다. -> 2*2*2 = 8</code></pre>
+<pre><code>num1 = 11
+num2 = 2
+result1 = num1//num2 # 몫 5
+result2 = num1%num2 # 나머지 1 </code></pre>
+<pre><code>num1 = 5
+num2 = 3
+num1 == num2 #False
+num1 != num2 #True
+num1 >= num2 #True
+num1 <= num2 #False</code></pre>
 
 
 
