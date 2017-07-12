@@ -132,18 +132,19 @@ while True:
         print(j)
 #0,0,1,1,0,1,2,0,1</code></pre>
 
+***
+* Number : 5
+* Date : 2017년 7월 _일
+* Contents of study
 6. 조건문
 7. 모듈
 8. 함수
 9. List
 10. Tuple
 11. Dictionary
-12. 
+12. 이중 List
+13. Class
 
-***
-* Number : 5
-* Date : 2017년 7월 _일
-* Contents of study
 
 ***
 * Number : 6
