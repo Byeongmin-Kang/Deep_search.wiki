@@ -101,7 +101,11 @@ num1 <= num2 #False</code></pre>
 - 반복문은 매우 중요하다.
 - 반복문에 사용되는 것은 for와 while을 쓴다.
 - for은 반복해야하는 횟수를 알고 있을 때, 사용한다.
+- for에서 range의 괄호()안에 들어가는 수는, 반복하는 횟수를 나타내는데 이 값은 0부터 시작한다.
+- 0부터가 아니라, 1부터 시작하려면, for ~ in range(1,~~)으로 나타낸다. 
 - while은 반복해야하는 횟수를 모르거나 특정 조건에서 반복을 그만할 때, 사용한다. 
+- 여러 겹으로 되어있는 반복문을 해석할때는 맨 밖의 반복문이 시작되면 그 속의 반복문이 전체 돌아가고, 
+다시 가장 바깥쪽의 두번째가 시작된다. 
 - ex) 
 
 <pre><code>#for 기본형태
@@ -111,8 +115,22 @@ while True:
     if      : #while이 break하는 조건
         break #반복문을 빠져나갈 때 사용하는 키워드 
 </code></pre>
-<pre><code></code></pre>
-
+<pre><code>for i in range(5): 
+    print(i) #0,1,2,3,4</code></pre>
+<pre><code>for i in range(1,5):
+    print(i) #1,2,3,4</code></pre>
+<pre><code>number = 1234
+while True:
+    temp = number%10
+    print(temp) #4,3,2,1
+    number = number//10
+    if number == 0:
+        break </code></pre>
+<pre><code> for i in range(3):
+    print(i)
+    for j in range(2):
+        print(j)
+#0,0,1,1,0,1,2,0,1</code></pre>
 
 6. 조건문
 7. 모듈
