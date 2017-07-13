@@ -141,6 +141,9 @@ while True:
 - else는 나머지 조건이 모두 아닌 것을 나타낸다. 
 - if, elif, else 다음에는 조건과 수행해야할 문장이 나온다. 
 - 조건문은 활용범위가 무궁무진하기 때문에, 잘 알아둬야한다!
+- elif와 else는 무조건 사용하지 않아도 된다. -> if하나만 사용가능
+- 위의 말은 조건을 하나만 주어도 될 때가능하다는 것이다. 
+- if~ if~ if~ -> 불가능 (같은 범위내에서 : 들여쓰기가 같은위치)
 - ex)  
 
 <pre><code>money = 8000
@@ -148,7 +151,7 @@ if money >= 10000 :
     print('택시를 타고 가라')
 elif money<10000 and money>= 4000:
     print('지하철을 이용해라')
-elif money>4000 and money>=1500:
+elif money<4000 and money>=1500:
     print('버스를 이용해라')
 elif money<1500 :
     print('그냥 걸어가라')
@@ -157,6 +160,13 @@ else :
 
 
 
+
+
+
+***
+* Number : 6
+* Date : 2017년 7월 _일
+* Contents of study
 7. 모듈
 8. 함수
 9. List
@@ -164,13 +174,6 @@ else :
 11. Dictionary
 12. 이중 List
 13. Class
-
-
-***
-* Number : 6
-* Date : 2017년 7월 _일
-* Contents of study
-
 ***
 * Number : 7
 * Date : 2017년 7월 _일
