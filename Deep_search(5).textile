@@ -134,9 +134,29 @@ while True:
 
 ***
 * Number : 5
-* Date : 2017년 7월 _일
+* Date : 2017년 7월 13일
 * Contents of study
 6. 조건문
+- 조건문의 형태는 if ~ elif~ elif~ ... elif~ else 로 구성된다
+- else는 나머지 조건이 모두 아닌 것을 나타낸다. 
+- if, elif, else 다음에는 조건과 수행해야할 문장이 나온다. 
+- 조건문은 활용범위가 무궁무진하기 때문에, 잘 알아둬야한다!
+- ex)  
+
+<pre><code>money = 8000
+if money >= 10000 :
+    print('택시를 타고 가라')
+elif money<10000 and money>= 4000:
+    print('지하철을 이용해라')
+elif money>4000 and money>=1500:
+    print('버스를 이용해라')
+elif money<1500 :
+    print('그냥 걸어가라')
+else :
+    print('니 알아서 해라')</code></pre>
+
+
+
 7. 모듈
 8. 함수
 9. List
