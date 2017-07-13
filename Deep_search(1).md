@@ -4,7 +4,7 @@
 * 강의 내용
     1. 1주차 : 빅데이터와 4차 산업혁명의 관련된 기본 강의와 python 그리고 기초적인 S/W 지식
     2. 2주차 : python, Linux
-    3. 3주차 : python, Linux, 멋사(Like Lion) 취업 멘토링 
+    3. 3주차 : python, Linux, 멋사(Like Lion) 취업 멘토링, Mysql
     4. 4주차 :
     5. 5주차 : 
 
