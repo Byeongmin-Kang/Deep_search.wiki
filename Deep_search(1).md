@@ -16,3 +16,12 @@ game-01 매출 감소 원인 찾기(team)
 
 ***
 * 2주차 강의 내용
+
+
+
+***
+* 3주차 강의 내용
+- python
+- Linux
+- LikeLion mentoring
+- Mysql
